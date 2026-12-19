@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+textblob
+jupyter
+nbformat
+nbconvert
+ipykernel
+openpyxl
+python-dotenv
